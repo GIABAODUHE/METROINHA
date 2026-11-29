@@ -324,6 +324,10 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=htvc-ca-nhac
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
 #EXTVLCOPT:http-header=bypass-tunnel-reminder: true
 http://huetr-iptv-live.loca.lt/live/Yeah1/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Thiếu Nhi" tvg-logo="https://yt3.googleusercontent.com/6Nh5gbn_rs7t_ZL_MBvbMJLyFXzcFKXD7KFPxhSGAvS5SiI0XXDm8UYVatJetWoFfY8Zwyz5=s900-c-k-c0x00ffffff-no-rj", BH Kids
+#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
+#EXTVLCOPT:http-header=bypass-tunnel-reminder: true
+http://huetr-iptv-live.loca.lt/live/BH/index.m3u8
 #EXTINF:-1 tvg-id="htvcphimhd" group-title="HTVC" tvg-logo="https://i.imgur.com/SXV3ya9.png" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/htvcmovieshd_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8", HTVC Phim
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=15
@@ -399,7 +403,7 @@ https://freem3u.xyz/api/live/play.m3u8?vid=33
 #EXTINF:-1 tvg-id="hanoi2" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/H2_HaNoi.png", Báo & PTTH Hà Nội 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=34
-#EXTINF:-1 tvg-id="hanoi2" group-title="Địa phương" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_H%C3%A0_N%E1%BB%99i_-_HTV.svg/1280px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_H%C3%A0_N%E1%BB%99i_-_HTV.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", Hà Nội Livestream
+#EXTINF:-1 tvg-id="" group-title="Địa phương" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_H%C3%A0_N%E1%BB%99i_-_HTV.svg/1280px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_H%C3%A0_N%E1%BB%99i_-_HTV.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", Hà Nội Livestream
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
 #EXTVLCOPT:http-header=bypass-tunnel-reminder: true
 http://huetr-iptv-live.loca.lt/live/HN/index.m3u8
@@ -1330,10 +1334,13 @@ http://tv.kgtv.vn/live/kgaudio/kgaudio.m3u8
 http://tv.ctvcamau.vn/live/radio/radio.m3u8
 #------------------------RADIO QUỐC TẾ------------------------#
 #EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/puhzqaytwg9d.png" group-title="Radio Quốc Tế", Cherry Radio
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://a11.asurahosting.com:6750/radio.mp3
 #EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/drtsudtr6tpf.png" group-title="Radio Quốc Tế", M Radio Giải Trí Việt Nam
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://byvn.net/rENp
 #EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/465/rfi-vietnam-tieng-viet.2e06ecb8.png" group-title="Radio Quốc Tế", RFI Vietnam
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://rfienvietnamien64k.ice.infomaniak.ch/rfienvietnamien-64.mp3
 #------------------------NGHE NHẠC------------------------#
 #EXTINF:-1 group-title="Nghe nhạc" tvg-logo="https://photo-zmp3.zmdcdn.me/cover_rect/5/0/8/f/508fb88137284723e67c83b9c9fede28.jpg", ZingRadio 1 - Vpop
