@@ -89,6 +89,10 @@ https://livevlisctcdnw.seenow.vn/livesnv2/THETHAO_HD/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2f571f6db60340e8a3cc3a5395d21611:553752778fe0d3ea79d434bf5f867f26
 https://livevlisctcdnw.seenow.vn/livesnv2/VAN_HOA/manifest.mpd
+#EXTINF:-1 tvg-id="" group-title="Xổ số" tvg-logo="https://images.seeklogo.com/logo-png/51/2/x-s-logo-png_seeklogo-511466.png" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/htvc-ca-nhac/${start}/${offset}", Xổ số kiến thiết miền Bắc (18h00)
+#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
+#EXTVLCOPT:http-header=bypass-tunnel-reminder: true
+http://huetr-iptv-live.loca.lt/live/XSMB/index.m3u8
 #EXTINF:-1 tvg-id="onechannel" group-title="VTVcab" tvg-logo="https://i.imgur.com/87JEXEQ.png", ON E-Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -203,6 +207,10 @@ https://vmttv.dpdns.org/VTVGo/?sctv1
 #EXTINF:-1 tvg-id="sctv2hd" group-title="SCTV" tvg-logo="https://i.imgur.com/UpBZOaH.png", SCTV2-TODAY TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://freem3u.xyz/api/live/play.m3u8?vid=201
+#EXTINF:-1 tvg-id="" group-title="Xổ số" tvg-logo="https://yt3.googleusercontent.com/BxwuDosPc4rvn_sSOI_kdI0ErnrojFaJK3ERvgXAaqPUm1RJOqFkkuG1ngzLaD4Ljv7_rnnx=s900-c-k-c0x00ffffff-no-rj" catchup="append" catchup-days="2" catchup-source="https://api.vthanhtivi.pw/v1/dvr/vieon/htvc-ca-nhac/${start}/${offset}", Xổ số Điện toán Việt Nam - Vietlott (18h00)
+#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
+#EXTVLCOPT:http-header=bypass-tunnel-reminder: true
+http://huetr-iptv-live.loca.lt/live/Vietlott/index.m3u8
 #EXTINF:-1 tvg-id="sctv3hd" group-title="SCTV" tvg-logo="https://i.imgur.com/wZrGAtH.png", SCTV3-Kênh Thiếu Nhi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://vmttv.dpdns.org/VTVGo/?sctv3
