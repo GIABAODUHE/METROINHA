@@ -1125,6 +1125,10 @@ https://huetr-iptv-live.loca.lt/live/Lofi22/index.m3u8
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
 #EXTVLCOPT:http-header=bypass-tunnel-reminder: true
 https://huetr-iptv-live.loca.lt/live/Lofi23/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Lofi Girl" tvg-logo="https://i.ytimg.com/vi/SnX4knSvyko/maxresdefault.jpg", bossa lofi radio 🌴 chill music for relaxing days
+#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
+#EXTVLCOPT:http-header=bypass-tunnel-reminder: true
+https://huetr-iptv-live.loca.lt/live/Lofi24/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://yt3.googleusercontent.com/NKUNfkXGmKEjzBEEkFUoLpRKUqJGOA4KQ5VknBod-Npk2eRARp6VnR8OkRbjmQw7mArR6sAR4kk=s160-c-k-c0x00ffffff-no-rj", Dreamcore
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
 #EXTVLCOPT:http-header=bypass-tunnel-reminder: true
