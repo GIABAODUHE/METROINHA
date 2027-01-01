@@ -1006,10 +1006,14 @@ http://huetr-iptv-live.loca.lt/live/NASA1/index.m3u8
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
 #EXTVLCOPT:http-header=bypass-tunnel-reminder: true
 http://huetr-iptv-live.loca.lt/live/NASA2/index.m3u8
-#EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://i.ytimg.com/vi/OOBHpdo1dZU/mqdefault.jpg", US-UK Lofi Cover
+#EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://mms.businesswire.com/media/20260911312666/en/1572614/22/Roblox_Logo_2022-1.jpg", Roblox
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
 #EXTVLCOPT:http-header=bypass-tunnel-reminder: true
-http://huetr-iptv-live.loca.lt/live/USUK/index.m3u8
+http://huetr-iptv-live.loca.lt/live/RO/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Minecraft_Logo-en.svg/3840px-Minecraft_Logo-en.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", Minecraft
+#EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
+#EXTVLCOPT:http-header=bypass-tunnel-reminder: true
+http://huetr-iptv-live.loca.lt/live/Minecraft/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lW0M6-Qnh14D5d1wFTRrVauQc_XdVA9WWNzdssKjtbaLg=s900-c-k-c0x00ffffff-no-rj", Giọng Ca Để Đời 
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
 #EXTVLCOPT:http-header=bypass-tunnel-reminder: true
