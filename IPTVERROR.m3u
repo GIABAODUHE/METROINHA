@@ -88,7 +88,7 @@ https://vrhxx6ozhpliv.vcdn.cloud/hls/playout.m3u8
 https://tv.vietanhtv.top/vieon/vieon.php?id=vie-giai-tri-hd
 #EXTINF:-1 tvg-id="onphimviet" group-title="VTVcab" tvg-logo="https://i.imgur.com/MPNlpzb.png", ON Phim Việt
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://vmttv.dpdns.org/tv360/?id=vtvcab-2-phim-viet-hd
+https://livevlisctcdnw.seenow.vn/vtvcabvtvgo/PHIM_VIET/index.m3u8
 #EXTINF:-1 tvg-id="onsports" group-title="VTVcab" tvg-logo="https://i.imgur.com/moYwxwf.png", ON Sports HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -113,7 +113,11 @@ http://huetr-iptv-live.loca.lt/live/XSMB/index.m3u8
 https://livevlisctcdnw.seenow.vn/livesnv2/E_CHANNEL/manifest.mpd
 #EXTINF:-1 tvg-id="onsportsplus" group-title="VTVcab" tvg-logo="https://i.imgur.com/cFs8OVb.png", ON Sports+ 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-http://aismile.dpdns.org/play/Xp0xPSl85wdNA55xBqtBGdjvrwZKrL-vbYz4nY_dUms/ts
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=74ab34e600004dce9d96825059bc2745:b6f8a710e2d642aaa0a54fd7514a1348
+https://livesct.vtvprime.vn/livesnv2/HAY_TV/manifest.mpd
 #EXTINF:-1 tvg-id="ono2tv" group-title="VTVcab" tvg-logo="https://i.imgur.com/nqwVkmM.png", On O2TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -145,7 +149,7 @@ https://livevlisctcdnw.seenow.vn/mean/FILM_TV/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=414a288afe3d4f3985407d9613ec21eb:31d12c6d561e208f4c79b4a6c280dd5b
 https://livevlisctcdnw.seenow.vn/livesnv2/STYLE_TV_HD/manifest.mpd
-#EXTINF:-1 tvg-id="onhomeshopping" group-title="VTVcab" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/ac/ON_Home_Shopping.png/revision/latest?cb=20240806013646&path-prefix=vi", ON Home Shopping
+#EXTINF:-1 tvg-id="onhomeshopping" group-title="VTVcab" tvg-logo="https://img.vtvprime.vn/IIdGuJBU2lwWeYBjFnuDjQvqOXgjv1zgDs2Z2sjxgCM/rs:fit:836:468/czM6Ly9wcmQtc24taW1hZ2VzL2NoYW5uZWwvNTQ1Y2ZmN2MtMzlkNS00Zjg5LWE1MzgtMGMwNDMzZjg1ZDRkLnBuZw==.png", VTVcab Shop
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -410,7 +414,7 @@ https://vmttv.dpdns.org/tv360/mpd.php?id=61&cdn=2
 #EXTINF:-1 tvg-id="cantho3" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/CanTho3.png", Báo & PTTH Thành Phố Cần Thơ 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://vmttv.dpdns.org/tv360/mpd.php?id=84&cdn=2
-#EXTINF:-1 tvg-id="sonla" group-title="Địa phương" tvg-logo="https://i.imgur.com/QZT6GIh.png", Báo & PTTH Sơn La
+#EXTINF:-1 tvg-id="sonla" group-title="Địa phương" tvg-logo="https://i.imgur.com/QZT6GIh.png", Snews-Báo & PTTH Sơn La
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://vmttv.dpdns.org/tv360/mpd.php?id=85&cdn=2
 #EXTINF:-1 tvg-id="quangtri" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/QTTV_QuangTri.png", Báo & PTTH Quảng Trị
@@ -465,16 +469,16 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=thvl4-hd
 #EXTINF:-1 tvg-id="vinhlong5hd" group-title="Địa phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/17/THVL5.png/revision/latest/scale-to-width-down/1000?cb=20250830060643&path-prefix=vi", Báo & PTTT Vĩnh Long 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://vmttv.dpdns.org/tv360/mpd.php?id=91&cdn=2
-#EXTINF:-1 tvg-id="thvl-fast_phim" group-title="THLV Fast" tvg-logo="http://static3.thvli.vn/assets/thumbnail/2026/11/09/vombh4o4_buttonchanels_thvl_2026_phim.png", THVL Phim
+#EXTINF:-1 tvg-id="thvl-fast_phim" group-title="THLV Fast" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg/3840px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", THVL Phim
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://amg30823-amg30823c5-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c5-amgplt0985/playlist.m3u8
-#EXTINF:-1 tvg-id="thvl-fast_giai-tri" group-title="THVL Fast" tvg-logo="http://static3.thvli.vn/assets/thumbnail/2026/11/09/j159617q_buttonchanels_thvl_2026_giaitri.png", THVL Giải Trí
+#EXTINF:-1 tvg-id="thvl-fast_giai-tri" group-title="THVL Fast" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg/3840px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", THVL Giải Trí
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://amg30823-amg30823c6-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c6-amgplt0985/playlist.m3u8
-#EXTINF:-1 tvg-id="thvl-fast_thieu-nhi" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/ch99vpqy_buttonchanels_thvl_2026_thieunhi.png", THVL Thiếu Nhi
+#EXTINF:-1 tvg-id="thvl-fast_thieu-nhi" group-title="Địa phương" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg/3840px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", THVL Thiếu Nhi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://amg30823-amg30823c7-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c7-amgplt0985/playlist.m3u8
-#EXTINF:-1 tvg-id="thvl-fast_chuyen-de" group-title="Địa phương" tvg-logo="https://static3.thvli.vn/assets/thumbnail/2026/11/09/83hnkzf9_buttonchanels_thvl_2026_chuyende.png", THVL Chuyên Đề
+#EXTINF:-1 tvg-id="thvl-fast_chuyen-de" group-title="Địa phương" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg/3840px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", THVL Chuyên Đề
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://amg30823-amg30823c8-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c8-amgplt0985/playlist.m3u8
 #EXTINF:-1 tvg-id="angiang1" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ATV1_AnGiang.png", Báo & PTTH An Giang 1
@@ -560,53 +564,6 @@ https://vmttv.dpdns.org/tv360/mpd.php?id=52&cdn=2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Mobile Safari/537.36
 https://vmttv.dpdns.org/tv360/mpd.php?id=71&cdn=2
 #------------------------Quốc Tế------------------------#
-#EXTINF:-1 tvg-id="boxhits" group-title="📦| In The Box"  tvg-logo="https://img-zlr1.tv360.vn/image1/2021/08/03/16/1627983804741/9828b27e4fe4_480_270.png",Box Hits
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livevlisctcdnw.seenow.vn/mean/BOXHIT/manifest.mpd
-#EXTINF:-1 tvg-id="boxmovie1" group-title="📦| In The Box"  tvg-logo="https://img-zlr1.tv360.vn/image1/2020/11/12/10/1605151526106/ab9f4531a232_480_270.png",Box Movie 1 
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livevlisctcdnw.seenow.vn/mean/BM1/manifest.mpd
-#EXTINF:-1 tvg-id="hollywoodclassics" group-title="📦| In The Box"  tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600822419264/1ce59b8c00e8_480_270.png",Hollywood Classic 
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livevlisctcdnw.seenow.vn/mean/HC/manifest.mpd
-#EXTINF:-1 tvg-id="inthebox" group-title="📦| In The Box" group-logo="https://tv.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://img-zlr1.tv360.vn/image1/2021/08/03/17/1627985890695/59bf29fc7eeb_480_270.png",In The Box
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-
-#EXTINF:-1 tvg-id="happykids" group-title="📦| In The Box"  tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600823512270/ee08dd0e8b64_640_360.png",Happy Kids 
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/3.4.4 (Linux;Android 9) ExoPlayerLib/2.13.3
-
-#EXTINF:-1 tvg-id="woman" group-title="📦| In The Box"  tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600822442611/f6b738c3d05a_480_270.png",Woman 
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#EXTINF:-1 tvg-id="woman" group-title="📦| In The Box"  tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600822442611/f6b738c3d05a_480_270.png",Woman
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Mobile Safari/537.36  
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livevlisctcdnw.seenow.vn/Live_DASHDRM1/WO/manifest.mpd
-#EXTINF:-1 tvg-id="man" group-title="📦| In The Box"  tvg-logo="https://img-zlr1.tv360.vn/image1/2021/08/02/18/1627902182400/125faee2618c_480_270.png",Man
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-
-#EXTINF:-1 tvg-id="planetearthhd" group-title="📦| In The Box" l tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600823484363/34cadc4f9c06_640_360.png",Planet Earth 
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-
-#EXTINF:-1 tvg-id="drfithd" group-title="📦| In The Box"  tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600822429190/7b74ab00eb3e_480_270.png",Dr Fit 
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-
-#EXTINF:-1 tvg-id="musicbox" group-title="📦| In The Box"  tvg-logo="https://img-zlr1.tv360.vn/image1/2023/07/20/10/1689822939536/68d521f6938e_480_270.png",Music box
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2942ed303e0d40c9b99c94c587bbf509:96cda24109734fb7920d799d58d1a9ae
-https://livevlisctcdnw.seenow.vn/mean/MUSICBOX/manifest.mpd
 #EXTINF:0 tvg-id="spotv1" group-title="Quốc Tế" tvg-logo="https://i.imgur.com/hXYkO7B.png",SPOTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Mobile Safari/537.36  
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -712,8 +669,6 @@ https://vmttv.dpdns.org/tv360/mpd.php?id=214&cdn=1
 https://vmttv.dpdns.org/tv360/mpd.php?id=96&cdn=2
 #EXTINF:-1 tvg-id="france24eng" group-title="Quốc Tế" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/07/23/1775577775404/09de37d2a0ee_480_270.png", France 24 SD-Việt Nam
 https://vmttv.dpdns.org/tv360/mpd.php?id=10007&cdn=2
-#EXTINF:-1 tvg-id="france24eng" group-title="Quốc Tế" tvg-logo="https://i.imgur.com/YF2zMTz.png", France 24-Tiếng Anh
-https://tv.vietanhtv.top/sctv/tv.php?id=france-24-tieng-anh
 #EXTINF:-1 tvg-id="kbsworld" group-title="Quốc Tế" tvg-logo="https://i.imgur.com/vylHBC8.png", KBS World-Việt Nam
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://vmttv.dpdns.org/tv360/mpd.php?id=213&cdn=2
@@ -789,55 +744,55 @@ https://vmttv.dpdns.org/tv360/mpd.php?id=9901&cdn=2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=47404f622db3536c867b2545581aadb4:9fbdc12cfe74564fd4329baa6a6d1968
-https://vmttv.dpdns.org/tv360/?id=tv360-1
+https://vmttv.dpdns.org/tv360/mpd.php?id=2554&cdn=1
 #EXTINF:-1 tvg-id="tv360plus2" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189794311/c4d18ecff9f7_640_360.png", TV360+2
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2c24f672f7715433a83953e74ae564b1:10a63f9f2ccd81dfc4a05263c2fd1575
-https://vmttv.dpdns.org/tv360/?id=tv360-2
+https://vmttv.dpdns.org/tv360/mpd.php?id=1&cdn=2
 #EXTINF:-1 tvg-id="tv360plus3" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189872609/e569653d09d3_640_360.png", TV360+3
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=8405a15e96b35497bde131a29e7fb67e:adb30d908915cf14760880240961a5ed
-https://vmttv.dpdns.org/tv360/?id=tv360-3
+https://vmttv.dpdns.org/tv360/mpd.php?id=148&cdn=2
 #EXTINF:-1 tvg-id="tv360plus4" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189917617/5db9e5a7d0fd_640_360.png", TV360+4
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=70d033252d025d719ba70a37acc0f5c8:6ca465d8b3018f1604da6d43d3395a6d
-https://vmttv.dpdns.org/tv360/?id=tv360-4
+https://vmttv.dpdns.org/tv360/mpd.php?id=2458&cdn=1
 #EXTINF:-1 tvg-id="tv360plus5" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/21/1727189978632/51f31c767a91_640_360.png", TV360+5
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ad06f4610c564dc78f5955b71fa85fe8:0ebfe0ecc37ddb67b2bc9580e1b8fbed
-https://vmttv.dpdns.org/tv360/?id=tv360-5
+https://vmttv.dpdns.org/tv360/mpd.php?id=9867&cdn=1
 #EXTINF:-1 tvg-id="tv360plus6" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2024/09/24/22/1727190010448/7463a4b5c14d_640_360.png", TV360+6
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=e1389121e18651169badabee05aef5ba:0b65b7091cd1474160e0de4ef106ac5d
-https://vmttv.dpdns.org/tv360/?id=tv360-6
+https://vmttv.dpdns.org/tv360/mpd.php?id=9868&cdn=1
 #EXTINF:-1 tvg-id="tv360plus7" group-title="Sự Kiện TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/177626714329/4631db40bb03_480_270.png", TV360+7
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=072f0a0d4eda40cbb04dfadf521a2b9f:2fb11373b36e018573d3b07132df050e
-https://vmttv.dpdns.org/tv360/?id=tv360-7
+https://vmttv.dpdns.org/tv360/mpd.php?id=9869&cdn=1
 #EXTINF:-1 tvg-id="tv360plus8" group-title="Sự Kiện TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/1776267211780/516c4028c806_480_270.png", TV360+8
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1a08bd3a8c565cdfa4e01a0273915f40:d956d96ac3799d42441f582ec12f10df
-https://vmttv.dpdns.org/tv360/?id=tv360-8
+https://vmttv.dpdns.org/tv360/mpd.php?id=9870&cdn=1
 #EXTINF:-1 tvg-id="tv360plus9" group-title="Sự Kiện TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2024/09/30/22/1727709197325/1be646ba55c5_640_360.png", TV360+9
-https://vmttv.dpdns.org/tv360/?id=tv360-9
+https://vmttv.dpdns.org/tv360/mpd.php?id=9887&cdn=1
 #EXTINF:-1 tvg-id="tv360plus10" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2025/09/30/16/1759223393533/4ff09f8a4b49_480_270.png", TV360+10
-https://vmttv.dpdns.org/tv360/?id=tv360-10
+https://vmttv.dpdns.org/tv360/mpd.php?id=9957&cdn=1
 #EXTINF:-1 tvg-id="tv360plus11" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2025/09/30/16/175922342147/3c89be41fe63_480_270.png", TV360+11
-https://vmttv.dpdns.org/tv360/?id=tv360-11
+https://vmttv.dpdns.org/tv360/mpd.php?id=9958&cdn=1
 #EXTINF:-1 tvg-id="tv360plus12" group-title="Sự Kiện TV360" tvg-logo="https://img-ali1.tv360.vn/image1/2026/03/05/10/1772681417916/2433e49579ab_640_360.png", TV360+12
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -849,25 +804,33 @@ https://vmttv.dpdns.org/tv360/?id=tv360-12
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"hW8pGvNaXbe30MlEsymTuQ","k":"qjVHVH8IT-TJ6lIG7_treA"}],"type":"temporary"}
-https://vmttv.dpdns.org/tv360/?id=tv360-13
+https://vmttv.dpdns.org/tv360/mpd.php?id=10022&cdn=2
 #EXTINF:-1 tvg-id="tv360plus14" group-title="Sự Kiện TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/05/15/01/177878325467/bbecb3ccb477_480_270.png", TV360+14
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"5XsAjO26XRKhkuZhUrthyg","k":"pLWNVDscBC-LOZ8mgEC2Iw"}],"type":"temporary"}
-https://vmttv.dpdns.org/tv360/?id=tv360-14
+https://vmttv.dpdns.org/tv360/mpd.php?id=10023&cdn=2
 #EXTINF:-1 tvg-id="tv360plus15" group-title="Sự Kiện TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/05/15/01/1778783528367/ddfa21d56253_480_270.png", TV360+15
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"wwWyLf1tVeOZirJ5zJjg0w","k":"EpmDNcfaiYd6obHVDx7BdA"}],"type":"temporary"}
-https://vmttv.dpdns.org/tv360/?id=tv360-15
+https://vmttv.dpdns.org/tv360/mpd.php?id=10024&cdn=2
 #EXTINF:-1 group-title="Sự Kiện TV360" tvg-logo="https://img-zlr1.tv360.vn/image1/2025/09/17/17/175810574912/a5f8181388ab_480_270.png", TV360 Promo
-https://vmttv.dpdns.org/tv360/?id=tv360
-#EXTINF:-1 tvg-id="" group-title="Sự Kiện TV360" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/09/18/1791545103696/96eed9b7eda2_480_270.png", Livestream 01
-https://vmttv.dpdns.org/tv360/?id=livestream-01
-#EXTINF:-1 tvg-id="" group-title="Sự Kiện TV360" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/09/18/1791545103696/96eed9b7eda2_480_270.png", Livestream 02
-https://vmttv.dpdns.org/tv360/?id=livestream-02
+https://vmttv.dpdns.org/tv360/mpd.php?id=9904&cdn=1
+#EXTINF:-1 tvg-id="tv360ls01" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện TV360",TV360 Live Stream 01
+https://livestream-evg7.tv360.vn/manifest/livestream-01/master.m3u8
+#EXTINF:-1 tvg-id="tv360ls02" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện TV360",TV360 Live Stream 02
+https://livestream-evg7.tv360.vn/manifest/livestream-02/master.m3u8
+#EXTINF:-1 tvg-id="tv360ls03" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện TV360",TV360 Live Stream 03
+https://livestream-evg7.tv360.vn/manifest/livestream-03/master.m3u8
+#EXTINF:-1 tvg-id="tv360ls04" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện TV360",TV360 Live Stream 04
+https://livestream-evg7.tv360.vn/manifest/livestream-04/master.m3u8
+#EXTINF:-1 tvg-id="tv360ls05" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện TV360",TV360 Live Stream 05
+https://livestream-evg7.tv360.vn/manifest/livestream-05/master.m3u8
+#EXTINF:-1 tvg-id="tv360ls06" tvg-logo="https://media.vietteltelecom.vn/upload/ckfinder/images/Bai%20logo%203%20-%20bai%20viet%20(2).png" group-title="Sự Kiện TV360",TV360 Live Stream 06
+https://livestream-evg7.tv360.vn/manifest/livestream-06/master.m3u8
 #------------------------Sự kiện VTVPrime------------------------#
 #EXTINF:-1 tvg-id="vtvprime1" group-title="Sự Kiện VTVPrime" tvg-logo="https://vtvprime.vn/sideLogoBig.png", VTVPrime 1
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
@@ -967,53 +930,52 @@ https://livevliatmcdw.seenow.vn/live/data8/SKSS5/Live_DASHDRM/SKSS5.mpd
 https://livevliatmcdw.seenow.vn/live/data8/SKSS6/Live_DASHDRM/SKSS6.mpd
 #------------------------Giải Trí------------------------#
 #EXTINF:-1 tvg-id="hoat-hinh" group-title="Giải Trí" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/07/15/1775549978212/fcfc9c6d7919_480_270.png",Hoạt hình
-https://vmttv.dpdns.org/tv360/?id=hoat-hinh
+https://vmttv.dpdns.org/tv360/mpd.php?id=9934&cdn=3
 #EXTINF:-1 tvg-id="phim-au-my" group-title="Giải Trí" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/09/08/1775697767861/9a6dc88794cf_480_270.png",Phim Âu Mỹ
-https://vmttv.dpdns.org/tv360/?id=phim-au-my
+https://vmttv.dpdns.org/tv360/mpd.php?id=9903&cdn=3
 #EXTINF:-1 group-title="Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/07/15/1775549899305/f54a93a767c5_480_270.png", Phim Việt
+https://vmttv.dpdns.org/tv360/mpd.php?id=9902&cdn=3
 #EXTINF:-1 tvg-id="360-anime" group-title="Giải Trí" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/13/13/1776063223569/462daff06d9d_480_270.png",360 Anime
-https://vmttv.dpdns.org/tv360/?id=360-anime
+https://vmttv.dpdns.org/tv360/mpd.php?id=10013&cdn=3
 #EXTINF:-1 tvg-id="360-phim-kinh-dien" group-title="Giải Trí" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/13/13/1776063200976/6ced2ef539a4_480_270.png",360 Phim Kinh điển
-https://vmttv.dpdns.org/tv360/?id=360-phim-kinh-dien
+https://vmttv.dpdns.org/tv360/mpd.php?id=10012&cdn=3
 #EXTINF:-1 tvg-id="360-hai-tinh-cam" group-title="Giải Trí" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/13/13/1776063183880/03439dc9da19_480_270.png",360 Hài-Tình cảm
-https://vmttv.dpdns.org/tv360/?id=360-hai-tinh-cam
+https://vmttv.dpdns.org/tv360/mpd.php?id=10011&cdn=3
 #EXTINF:-1 tvg-id="360-hoa-ngu" group-title="Giải Trí" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/09/08/1775697736867/3854900b7263_480_270.png",360 Hoa Ngữ
-https://vmttv.dpdns.org/tv360/?id=360-hoa-ngu
+https://vmttv.dpdns.org/tv360/mpd.php?id=10008&cdn=3
 #EXTINF:-1 tvg-id="360-hanh-dong-chau-a" group-title="Giải Trí" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/08/10/1775617851169/1f38a5af77c1_480_270.png",360 Hành động Châu Á
-https://vmttv.dpdns.org/tv360/?id=360-hanh-dong-chau-a
+https://vmttv.dpdns.org/tv360/mpd.php?id=10009&cdn=3
 #EXTINF:-1 tvg-id="360-k-drama" group-title="Giải Trí" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/09/21/1775744591740/79928f9b003f_480_270.png",360 K-Drama
-https://vmttv.dpdns.org/tv360/?id=360-k-drama
-#EXTINF:-1 tvg-id="360phim4k" group-title="Giải Trí" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/07/30/10/1785382803894/362700e9107b_640_360.png",360 Phim 4K
-https://vmttv.dpdns.org/tv360/?id=360-phim-4k
+https://vmttv.dpdns.org/tv360/mpd.php?id=10010&cdn=3
 #EXTINF:-1 tvg-id="360bolero" group-title="Giải Trí" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791858575882/443f73b6662b_480_270.png",360 Karaoke Bolero
-https://vmttv.dpdns.org/tv360/?id=360-karaoke-bolero
+https://vmttv.dpdns.org/tv360/mpd.php?id=10063&cdn=3
 #EXTINF:-1 tvg-id="360mrbean" group-title="Giải Trí" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791858821345/520250e785d1_640_360.png", 360 Mr.bean
-https://vmttv.dpdns.org/tv360/?id=360-mr-bean
+https://vmttv.dpdns.org/tv360/mpd.php?id=10064&cdn=3
 #EXTINF:-1 tvg-id="360doraemon" group-title="Giải Trí" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791859203131/6878ad4f88c0_640_360.png", 360 Doraemon
-https://vmttv.dpdns.org/tv360/?id=360-doraemon
+https://vmttv.dpdns.org/tv360/mpd.php?id=10065&cdn=3
 #EXTINF:-1 tvg-id="360conan" group-title="Giải Trí" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791859301551/c840fcf1e3e0_480_270.png", 360 Thám Tử Conan
-https://vmttv.dpdns.org/tv360/?id=360-tham-tu-conan
+https://vmttv.dpdns.org/tv360/mpd.php?id=10066&cdn=3
 #EXTINF:-1 tvg-id="360chautinhtri" group-title="Giải Trí" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791859374603/b55409354603_480_270.png", 360 Châu Tinh Trì
-https://vmttv.dpdns.org/tv360/?id=360-chau-tinh-tri
+https://vmttv.dpdns.org/tv360/mpd.php?id=10067&cdn=3
 #EXTINF:-1 tvg-id="360songkhoe" group-title="Giải Trí" tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791859801499/e3bcb47a3b1b_480_270.png", 360 Sống khỏe
-https://vmttv.dpdns.org/tv360/?id=360-song-khoe
+https://vmttv.dpdns.org/tv360/mpd.php?id=10068&cdn=3
 #------------------------Khoảng khắc thể thao------------------------#
 #EXTINF:-1 tvg-id="360-c1-chau-au" group-title="Khoảnh khắc thể thao" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/22/177626841934/e289a43bd190_480_270.png",360 C1 Châu Âu
-https://vmttv.dpdns.org/tv360/?id=360-c1-chau-au
+https://vmttv.dpdns.org/tv360/mpd.php?id=10014&cdn=3
 #EXTINF:-1 tvg-id="360-c2-chau-au" group-title="Khoảnh khắc thể thao" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/23/1776269925378/3875f76de1cd_480_270.png",360 C2 Châu Âu
-https://vmttv.dpdns.org/tv360/?id=360-c2-chau-au
+https://vmttv.dpdns.org/tv360/mpd.php?id=10015&cdn=3
 #EXTINF:-1 tvg-id="360-c3-chau-au" group-title="Khoảnh khắc thể thao" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/23/1776269965595/9f150757c9e3_480_270.png",360 C3 Châu Âu
-https://vmttv.dpdns.org/tv360/?id=360-c3-chau-au
+https://vmttv.dpdns.org/tv360/mpd.php?id=10016&cdn=3
 #EXTINF:-1 tvg-id="360-the-thao-chau-a" group-title="Khoảnh khắc thể thao" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/16/00/1776274695415/4b2703dbb4c4_480_270.png",360 Thể Thao Châu Á
-https://vmttv.dpdns.org/tv360/?id=360-the-thao-chau-a
+https://vmttv.dpdns.org/tv360/mpd.php?id=10017&cdn=3
 #EXTINF:-1 tvg-id="360-cong-thuc-1" group-title="Khoảnh khắc thể thao" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/15/23/1776269172914/ceaa765c5dbe_480_270.png",360 Công Thức 1
-https://vmttv.dpdns.org/tv360/?id=360-cong-thuc-1
+https://vmttv.dpdns.org/tv360/mpd.php?id=10018&cdn=3
 #EXTINF:-1 tvg-id="360-bundesliga" group-title="Khoảnh khắc thể thao" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/16/08/1776301510855/e14eaed5c4d8_480_270.png",360 Bundesliga
-https://vmttv.dpdns.org/tv360/?id=360-bundesliga
+https://vmttv.dpdns.org/tv360/mpd.php?id=10019&cdn=3
 #EXTINF:-1 tvg-id="360-golf" group-title="Khoảnh khắc thể thao" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/16/14/1776326073777/e6e315b781fb_480_270.png",360 Golf
-https://vmttv.dpdns.org/tv360/?id=360-golf
+https://vmttv.dpdns.org/tv360/mpd.php?id=10020&cdn=3
 #EXTINF:-1 tvg-id="360-tennis" group-title="Khoảnh khắc thể thao" group-logo="" tvg-logo="https://img-zlr1.tv360.vn/image1/2026/04/16/15/177632805669/a8c9881d6b08_480_270.png",360 Tennis
-https://vmttv.dpdns.org/tv360/?id=360-tennis
+https://vmttv.dpdns.org/tv360/mpd.php?id=10021&cdn=3
 #------------------------Đài Phát------------------------#
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/9/22/jack-1790048457337709609476.png", J97
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
