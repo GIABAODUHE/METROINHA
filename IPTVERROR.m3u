@@ -113,11 +113,7 @@ http://huetr-iptv-live.loca.lt/live/XSMB/index.m3u8
 https://livevlisctcdnw.seenow.vn/livesnv2/E_CHANNEL/manifest.mpd
 #EXTINF:-1 tvg-id="onsportsplus" group-title="VTVcab" tvg-logo="https://i.imgur.com/cFs8OVb.png", ON Sports+ 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f3d73b3a9b89462ebf7911004ea3b3b9:2e547a81ff90aa02648cb9e3f79e7339
-https://livesct.vtvprime.vn/livesnv2/HAY_TV/manifest.mpd
+http://aismile.dpdns.org/play/Xp0xPSl85wdNA55xBqtBGdjvrwZKrL-vbYz4nY_dUms/ts
 #EXTINF:-1 tvg-id="ono2tv" group-title="VTVcab" tvg-logo="https://i.imgur.com/nqwVkmM.png", On O2TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -469,16 +465,16 @@ https://tv.vietanhtv.top/vieon/vieon.php?id=thvl4-hd
 #EXTINF:-1 tvg-id="vinhlong5hd" group-title="Địa phương" tvg-logo="https://static.wikia.nocookie.net/logos/images/1/17/THVL5.png/revision/latest/scale-to-width-down/1000?cb=20250830060643&path-prefix=vi", Báo & PTTT Vĩnh Long 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://vmttv.dpdns.org/tv360/mpd.php?id=91&cdn=2
-#EXTINF:-1 tvg-id="thvl-fast_phim" group-title="THLV Fast" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg/3840px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", THVL Phim
+#EXTINF:-1 tvg-id="thvl-fast_phim" group-title="THVL FAST" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg/3840px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", THVL Phim
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://amg30823-amg30823c5-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c5-amgplt0985/playlist.m3u8
-#EXTINF:-1 tvg-id="thvl-fast_giai-tri" group-title="THVL Fast" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg/3840px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", THVL Giải Trí
+#EXTINF:-1 tvg-id="thvl-fast_giai-tri" group-title="THVL FAST" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg/3840px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", THVL Giải Trí
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://amg30823-amg30823c6-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c6-amgplt0985/playlist.m3u8
-#EXTINF:-1 tvg-id="thvl-fast_thieu-nhi" group-title="Địa phương" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg/3840px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", THVL Thiếu Nhi
+#EXTINF:-1 tvg-id="thvl-fast_thieu-nhi" group-title="THVL FAST" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg/3840px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", THVL Thiếu Nhi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://amg30823-amg30823c7-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c7-amgplt0985/playlist.m3u8
-#EXTINF:-1 tvg-id="thvl-fast_chuyen-de" group-title="Địa phương" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg/3840px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", THVL Chuyên Đề
+#EXTINF:-1 tvg-id="thvl-fast_chuyen-de" group-title="THVL FAST" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg/3840px-Logo_%C4%90%C3%A0i_Ph%C3%A1t_thanh_%26_Truy%E1%BB%81n_h%C3%ACnh_V%C4%A9nh_Long_-_THVL.svg.png?utm_source=vi.wikipedia.org&utm_campaign=index&utm_content=thumbnail", THVL Chuyên Đề
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
 https://amg30823-amg30823c8-amgplt0985.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30823-amg30823c8-amgplt0985/playlist.m3u8
 #EXTINF:-1 tvg-id="angiang1" group-title="Địa phương" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/ATV1_AnGiang.png", Báo & PTTH An Giang 1
