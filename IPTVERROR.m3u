@@ -49,7 +49,7 @@ https://flive-llc.fptplay53.net/live/media/vtv9/live247-hls-avc-192/vtv9.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://flive-llc.fptplay53.net/live/media/vtv10/live247-hls-avc-192/vtv10.m3u8
 #EXTINF:-1 tvg-id="vietnamtoday" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/ntd249/logochannel/refs/heads/main/VTV_VietnamToday.png", VIETNAM TODAY 
-https://vmttv.dpdns.org/tv360/?id=vietnam-today-hd
+https://vmttv.dpdns.org/tv360/mpd.php?id=9951&cdn=2
 #EXTINF:-1 tvg-id="vtvgo-fast-vui-ve" group-title="VTV Fast" tvg-logo="https://thumb.vtvdigital.org/transform?url=https://vtvgo-next-assets.vtvdigital.vn/prod/images/channel/20261106/2026110609/43f9e686-937a-4367-a8de-aece483e03ad-THUMBNAIL-KENH-VTVgo-Fast-Channel-500x281.png&width=640", VTV Vui Vẻ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 https://fast-channel-stg.vtvdigital.vn/playout/channels/auto-vui-ve/master.m3u8
@@ -197,8 +197,6 @@ https://livevlisctcdnw.seenow.vn/livesnv2/BIBI_PLUS_clear/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ca9c781a5ba142f2b03a8028fcecb847:c69c101846413ae8faa8d353c7979121
 https://livevlisctcdnw.seenow.vn/livesnv2/LIFE_TV/manifest.mpd
-#EXTINF:-1 tvg-id="vtvcab" group-title="VTVcab" tvg-logo="https://i.imgur.com/08s8VEy.png", Phim Hay
-
 #EXTINF:-1 tvg-id="ongolf" group-title="VTVcab" tvg-logo="https://i.imgur.com/BGF2I58.png", ON Golf
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 #KODIPROP:inpustream.adaptive.manifest_type=mpd
@@ -207,8 +205,6 @@ https://livevlisctcdnw.seenow.vn/livesnv2/LIFE_TV/manifest.mpd
 https://livevlisctcdnw.seenow.vn/mean/THETHAO_GOLF_HD/manifest.mpd
 #EXTINF:-1 tvg-id="onplusufc" group-title="VTVcab" tvg-logo="https://static.wikia.nocookie.net/logos/images/d/d2/ON_Plus.png/revision/latest/scale-to-width-down/800?cb=20211120091857&path-prefix=vi", ON Plus UFC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-
-#EXTINF:-1 tvg-id="VTC" group-title="VTC" tvg-logo="https://i.imgur.com/M7GmH5n.png", ITV 
 #------------------------TVB------------------------#
 #EXTINF:-1 group-title="TVB" tvg-logo="https://i.postimg.cc/597PXnqD/784px-Tvb-logo-svg.png", TVB VietNam
 https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8?ads.w=[WIDTH]&ads.h=[HEIGHT]&ads.cb=[CACHEBUSTER]&ads.ip=[IP]&ads.ua=[USER_AGENT]&ads.app_bundle=[APP_BUNDLE]&ads.app_name=[APP_NAME]&ads.did=[DEVICE_ID]&ads.device_make=[DEVICE_MAKE]&ads.device_model=[DEVICE_MODEL]
@@ -367,7 +363,7 @@ https://vmttv.dpdns.org/tv360/mpd.php?id=15&cdn=2
 https://vmttv.dpdns.org/tv360/mpd.php?id=132&cdn=2
 #EXTINF:-1 tvg-id="antvhd" group-title="🌐| Thiết yếu" tvg-logo="https://i.imgur.com/eGkFbAh.png" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/anninhtv_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8", ANTV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-vmttv.dpdns.org/tv360/mpd.php?id=20&cdn=2
+http://vmttv.dpdns.org/tv360/mpd.php?id=20&cdn=2
 #EXTINF:-1 tvg-id="qpvnhd" group-title="🌐| Thiết yếu" tvg-logo="https://i.imgur.com/UIGZw0y.png", QPVN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
 http://vmttv.dpdns.org/tv360/mpd.php?id=19&cdn=2
@@ -1122,7 +1118,7 @@ https://huetr-iptv-live.loca.lt/live/Lofi24/index.m3u8
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
 #EXTVLCOPT:http-header=bypass-tunnel-reminder: true
 http://huetr-iptv-live.loca.lt/live/Dream/index.m3u8
-#EXTINF:-1 tvg-id="" group-title="Thiếu Nhi" tvg-logo="https://images.wantedly.com/i/ZCYoboZ", Pops Kids-Doraemon
+#EXTINF:-1 tvg-id="" group-title="Thiếu Nhi" tvg-logo="https://i.pinimg.com/736x/49/e3/f3/49e3f38a5da042108e029f1ac7929096.jpg", Pops Kids-Doraemon
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
 #EXTVLCOPT:http-header=bypass-tunnel-reminder: true
 http://huetr-iptv-live.loca.lt/live/Doraemon/index.m3u8
