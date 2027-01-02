@@ -308,7 +308,7 @@ https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctvpth/playlist_720p.m3u8
 https://vmttv.dpdns.org/tv360/mpd.php?id=190&cdn=2
 #EXTINF:-1 tvg-id="htv2hd" group-title="HTV" tvg-logo="https://i.imgur.com/f3KlwDX.png" catchup="append" catchup-days="6" catchup-source="https://api.vthanhtivi.pw/v1/dvr/hplus/htv2-hd-2669/${start}/${offset}", HTV2-Vie Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-https://tv.vietanhtv.top/vieon/vieon.php?id=vie-channel-htv2-hd
+https://vmttv.dpdns.org/tv360/mpd.php?id=191&cdn=1
 #EXTINF:-1 tvg-id="" group-title="Giải Trí" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a6/Vie_Channel_by_DatViet_VAC_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" catchup="append" catchup-days="6" catchup-source="https://api.vthanhtivi.pw/v1/dvr/hplus/htv2-hd-2669/${start}/${offset}", Vie Channel by DatViet VAC
 #EXTVLCOPT:http-user-agent=IPTVPlayer/1.0
 #EXTVLCOPT:http-header=bypass-tunnel-reminder: true
@@ -363,10 +363,10 @@ https://vmttv.dpdns.org/tv360/mpd.php?id=15&cdn=2
 https://vmttv.dpdns.org/tv360/mpd.php?id=132&cdn=2
 #EXTINF:-1 tvg-id="antvhd" group-title="🌐| Thiết yếu" tvg-logo="https://i.imgur.com/eGkFbAh.png" catchup="append" catchup-days="2" catchup-source="https://tshift.fptplay.net/dvr/anninhtv_1000.stream/chunks_dvr_range-${start}-${offset}.m3u8", ANTV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-http://vmttv.dpdns.org/tv360/mpd.php?id=20&cdn=3
+http://vmttv.dpdns.org/tv360/mpd.php?id=20&cdn=2
 #EXTINF:-1 tvg-id="qpvnhd" group-title="🌐| Thiết yếu" tvg-logo="https://i.imgur.com/UIGZw0y.png", QPVN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36
-http://vmttv.dpdns.org/tv360/mpd.php?id=19&cdn=3
+http://vmttv.dpdns.org/tv360/mpd.php?id=19&cdn=2
 #EXTINF:-1 tvg-id="" group-title="Khác" tvg-logo="https://cdn.tienphong.vn/assets/web/styles/img/tienphong-logo-2025.png" group-title="", Báo Tiền Phong
 http://huetr-iptv-live.loca.lt/live/TP/index.m3u8
 #------------------------Địa Phương------------------------#
